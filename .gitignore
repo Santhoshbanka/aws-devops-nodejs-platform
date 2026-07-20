@@ -141,3 +141,13 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform/**
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Keep the lock file
+!terraform/.terraform.lock.hcl
